@@ -1,0 +1,27 @@
+{
+  "framework": null,
+  "buildCommand": "npm run build && mkdir -p dist && cp -R frontend/. dist/ && rm dist/admin.html",
+  "outputDirectory": "dist",
+  "functions": {
+    "api/index.js": {
+      "includeFiles": "frontend/admin.html"
+    }
+  },
+  "rewrites": [
+    {
+      "source": "/admin.html",
+      "destination": "/api/index?__sakan_route=/admin.html"
+    },
+    {
+      "source": "/api/:path((?!index$).*)",
+      "destination": "/api/index?__sakan_route=/api/:path"
+    },
+    {
+      "source": "/property-photos/:path*",
+      "destination": "/api/index?__sakan_route=/property-photos/:path*"
+    }
+  ],
+  "regions": [
+    "fra1"
+  ]
+}

@@ -201,8 +201,10 @@ photoFiles.addEventListener('change', () => {
     message(propertyError, 'Use up to 8 uploaded photos per property.', true);
     return;
   }
-  if (files.some((file) => !file.size || file.size > 8 * 1024 * 1024)) {
-    message(propertyError, 'Choose non-empty photos that are 8 MB or smaller.', true);
+  const pendingBytes = gallery.reduce((total, { file }) => total + (file?.size ?? 0), 0);
+  const selectedBytes = files.reduce((total, file) => total + file.size, 0);
+  if (files.some((file) => !file.size) || pendingBytes + selectedBytes > 4 * 1024 * 1024) {
+    message(propertyError, 'Choose non-empty photos totaling no more than 4 MB per save.', true);
     return;
   }
   gallery.push(...files.map((file) => ({ file, src: URL.createObjectURL(file) })));

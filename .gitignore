@@ -9,3 +9,5 @@ node_modules/
 /.vscode/
 /skills-lock.json
 /*.zip
+/.vercel/
+/dist/
