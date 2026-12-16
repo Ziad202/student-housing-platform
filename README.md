@@ -51,10 +51,6 @@ Errors use JSON with a readable `message`. A malformed ID or invalid input retur
 
 The home screenshots show the layout adapted from the team's [published Student Housing prototype](https://student-housing-80096443.figma.site/). Featured listings, prices and faculty options come from the application data. The course's separate Premium Stays Figma file still needs to be checked for exact Phase 1 fidelity.
 
-## Team
-
-Ziad Radi
-
 ## Photo credits
 
 The ten seeded properties use 17 generated photos and three photos recovered from the supplied Figma archive via the team's published site. The recovered files matched the archive's Git LFS checksums. All photos illustrate fictional listings, and each gallery is unique. The four legacy photos remain available to administrators under the Unsplash License. [Josh Applegate](https://unsplash.com/photos/a-dimly-lit-room-with-a-bed-and-a-window-s1-kUQN1RCU), [Alex Tyson](https://unsplash.com/photos/a-bedroom-with-a-bed-and-a-desk-in-it-MjjCUeiZMdY), [Francesco Ungaro](https://unsplash.com/photos/sunlit-hallway-leading-to-a-bedroom-with-a-bed-_y2-c0z93dI) and [Clay Banks](https://unsplash.com/photos/a-blue-couch-sitting-in-a-living-room-next-to-two-windows-nL2CbhdingE).
@@ -62,3 +58,9 @@ The ten seeded properties use 17 generated photos and three photos recovered fro
 The homepage hero photo comes from the team's [published prototype](https://student-housing-80096443.figma.site/).
 
 [Image sources, compression sizes and desktop/mobile measurements](docs/image-audit.md).
+
+## Project attribution
+
+Sakan was conceived and created by **Ziad Radi**.
+
+© 2026 Ziad Radi.
