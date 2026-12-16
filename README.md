@@ -53,7 +53,7 @@ The home screenshots show the layout adapted from the team's [published Student 
 
 ## Team
 
-Full names, student IDs and individual contributions are pending confirmation from the team. The handoff assigns Phase 1 and Phase 2 API routes to Ziad and a teammate, with setup, data, integration and submission shared among the other three members.
+Ziad Radi
 
 ## Photo credits
 
