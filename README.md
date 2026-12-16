@@ -59,8 +59,4 @@ The homepage hero photo comes from the team's [published prototype](https://stud
 
 [Image sources, compression sizes and desktop/mobile measurements](docs/image-audit.md).
 
-## Project attribution
 
-Sakan was conceived and created by **Ziad Radi**.
-
-© 2026 Ziad Radi.
