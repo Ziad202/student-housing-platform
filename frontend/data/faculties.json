@@ -1,0 +1,16 @@
+[
+  { "id": "fcds", "name": "Computers and Data Science", "lat": 31.2079, "lng": 29.9257 },
+  { "id": "engineering", "name": "Engineering", "lat": 31.2081, "lng": 29.9237 },
+  { "id": "medicine", "name": "Medicine", "lat": 31.2016, "lng": 29.9078 },
+  { "id": "dentistry", "name": "Dentistry", "lat": 31.201, "lng": 29.909 },
+  { "id": "pharmacy", "name": "Pharmacy", "lat": 31.2032, "lng": 29.9081 },
+  { "id": "science", "name": "Science", "lat": 31.1904, "lng": 29.9128 },
+  { "id": "arts", "name": "Arts", "lat": 31.2063, "lng": 29.9142 },
+  { "id": "business", "name": "Business", "lat": 31.2054, "lng": 29.9165 },
+  { "id": "law", "name": "Law", "lat": 31.205, "lng": 29.9162 },
+  { "id": "education", "name": "Education", "lat": 31.2069, "lng": 29.914 },
+  { "id": "fine-arts", "name": "Fine Arts", "lat": 31.2275, "lng": 29.9493 },
+  { "id": "agriculture", "name": "Agriculture", "lat": 31.2097, "lng": 29.943 },
+  { "id": "nursing", "name": "Nursing", "lat": 31.1989, "lng": 29.9208 },
+  { "id": "tourism", "name": "Tourism and Hotels", "lat": 31.2231, "lng": 29.9572 }
+]

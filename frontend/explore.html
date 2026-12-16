@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Explore housing | Student Housing Platform</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/explore.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap page explore-page" id="main">
+    <div class="page-heading">
+      <h1>Find student housing</h1>
+      <p>Find a room near your faculty, whether you’re staying for a few nights or the semester.</p>
+    </div>
+    <fieldset class="stay-switch">
+      <legend class="sr-only">Stay type</legend>
+      <label><input type="radio" name="category" value="" form="filters" checked><span>All stays<small>Nightly and monthly</small></span></label>
+      <label><input type="radio" name="category" value="Flex" form="filters"><span>Flex stay<small>Nightly</small></span></label>
+      <label><input type="radio" name="category" value="Residence" form="filters"><span>Residence<small>Monthly</small></span></label>
+    </fieldset>
+    <div class="explore-layout">
+      <div id="filter-column">
+        <aside class="panel filter-panel" id="filter-panel" aria-labelledby="filters-heading">
+          <div class="filter-panel-heading">
+            <h2 id="filters-heading">Filters</h2>
+            <button type="reset" form="filters" class="link-button" id="reset-filters">Clear all</button>
+            <button class="icon-button filters-mobile" type="button" id="close-filters" aria-label="Close filters" data-icon="x"></button>
+          </div>
+          <form id="filters" class="form-stack">
+            <div class="filter-group">
+            <label>Near faculty<select name="faculty" id="faculty"><option value="">Any faculty</option></select></label>
+            <p class="helper-text" id="faculty-context" hidden></p>
+            <fieldset class="distance-filter" id="distance-filter" disabled>
+              <legend>Distance from faculty</legend>
+              <div class="distance-options" role="group" aria-label="Maximum distance shortcuts">
+                <button type="button" data-distance="1" aria-pressed="false">1 km</button>
+                <button type="button" data-distance="2" aria-pressed="false">2 km</button>
+                <button type="button" data-distance="3" aria-pressed="false">3 km</button>
+                <button type="button" data-distance="5" aria-pressed="false">5 km</button>
+              </div>
+              <label class="sr-only" for="filter-distance">Custom maximum distance (km)</label>
+              <div class="unit-field"><input id="filter-distance" name="distance" type="number" min="0" step="any" inputmode="decimal" placeholder="No limit" aria-describedby="distance-guide"><span>km</span></div>
+            </fieldset>
+            <p class="helper-text" id="distance-guide">Choose a faculty to filter by distance.</p>
+            </div>
+            <div class="filter-group">
+            <div class="budget-control"><label for="filter-budget">Maximum rate</label>
+              <span class="unit-field">
+                <input id="filter-budget" name="budget" type="number" min="0" step="any" inputmode="decimal" placeholder="No limit" aria-describedby="budget-unit budget-guide">
+                <span id="budget-unit">EGP</span>
+              </span>
+            </div>
+            <label class="sr-only" for="budget-range">Maximum rate slider</label>
+            <input id="budget-range" type="range" min="0" max="1" value="1" aria-describedby="budget-unit">
+            <div class="budget-endpoints"><span>EGP 0</span><span id="budget-limit">No limit</span></div>
+            <p class="helper-text" id="budget-guide">Matches each listing’s nightly or monthly rate.</p>
+            </div>
+            <div class="filter-group">
+            <fieldset class="policy-options">
+              <legend>Eligible students</legend>
+              <label><input type="radio" name="policy" value="" checked> <span>Any</span></label>
+              <label><input type="radio" name="policy" value="Male"> <span>Male students</span></label>
+              <label><input type="radio" name="policy" value="Female"> <span>Female students</span></label>
+            </fieldset>
+            <div class="filter-guests">
+              <label for="filter-guests">Number of students</label>
+              <div class="filter-stepper">
+                <button class="icon-button" type="button" data-step="-1" aria-label="Fewer students" data-icon="minus" disabled></button>
+                <input id="filter-guests" name="capacity" type="number" min="1" step="1" inputmode="numeric" placeholder="Any">
+                <button class="icon-button" type="button" data-step="1" aria-label="More students" data-icon="plus"></button>
+              </div>
+              <p class="helper-text" id="capacity-guide"></p>
+            </div>
+            </div>
+            <details class="filter-more">
+              <summary>More preferences <span id="more-filter-count" hidden></span></summary>
+              <div class="form-stack">
+                <label>Accommodation<select name="accommodation" id="accommodation"><option value="">Any type</option></select></label>
+                <label class="check"><input type="checkbox" name="available"> Available only</label>
+                <label class="check"><input type="checkbox" name="saved"> Saved stays only</label>
+                <div id="amenities" class="amenity-filters"></div>
+              </div>
+            </details>
+          </form>
+        </aside>
+      </div>
+      <section aria-label="Search results">
+        <div class="results-toolbar">
+          <p id="result-count" role="status" tabindex="-1">Loading stays…</p>
+          <div class="result-actions">
+            <button class="button outline filters-mobile" type="button" id="toggle-filters" aria-controls="filter-dialog" aria-haspopup="dialog" aria-expanded="false" data-icon="sliders" disabled>
+              <span id="filter-toggle-label">Filters</span>
+            </button>
+            <label class="sort-control"><span class="sr-only">Sort by</span><select name="sort" form="filters">
+            <option value="default">Recommended</option><option value="distance">Nearest faculty</option><option value="ascending">Lowest rate</option><option value="descending">Highest rate</option>
+            </select></label>
+          </div>
+        </div>
+        <div class="filter-chips" id="active-filters" role="group" aria-label="Active filters" hidden></div>
+        <div class="compare-tray" id="compare-tray" hidden>
+          <div class="compare-info"><strong id="compare-count"></strong><p id="compare-message" role="status"></p>
+            <ul class="compare-picks" id="compare-picks" aria-label="Selected properties"></ul>
+          </div>
+          <div class="compare-actions">
+            <button class="button ghost" id="clear-compare" type="button">Clear all</button>
+            <a class="button primary" id="open-compare" href="/compare.html">Compare stays</a>
+          </div>
+        </div>
+        <div id="results" class="card-grid results-grid"></div>
+      </section>
+    </div>
+    <dialog class="filter-dialog" id="filter-dialog" aria-labelledby="filters-heading">
+      <div class="filter-dialog-body"></div>
+      <div class="filter-dialog-actions">
+        <p class="sr-only" id="draft-count" role="status"></p>
+        <button class="button primary" id="show-results" type="button">Show stays</button>
+      </div>
+    </dialog>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

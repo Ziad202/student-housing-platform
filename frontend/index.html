@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Explore short stays and semester housing near Alexandria University.">
+  <title>Student Housing Platform</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <link rel="stylesheet" href="/landing.css">
+  <script type="module" src="/js/home.js"></script>
+</head>
+<body class="landing">
+  <header id="site-header"></header>
+  <main id="main">
+    <section class="landing-hero wrap" aria-labelledby="hero-title">
+      <div class="landing-copy">
+        <p class="landing-label">Student housing · Alexandria</p>
+        <h1 id="hero-title">Stay for a night.<br><span>Stay for a semester.</span></h1>
+        <p class="landing-lede">Affordable housing built around student life. Flexible stays, honest spaces, and clear pricing near your faculty.</p>
+        <form class="landing-search" id="home-search" action="/explore.html">
+          <div class="search-tabs" role="group" aria-label="Stay type">
+            <button type="button" data-stay="Flex" aria-pressed="true" data-icon="clock">Flex stay</button>
+            <button type="button" data-stay="Residence" aria-pressed="false" data-icon="house">Residence</button>
+          </div>
+          <input name="category" type="hidden" value="Flex">
+          <div class="search-fields">
+            <label>Near your faculty
+              <select id="home-faculty" name="faculty" aria-label="Faculty">
+                <option value="">Select your faculty</option>
+              </select>
+            </label>
+            <label><span id="home-date-label">Check in</span><input name="start" type="date"></label>
+            <label>Students
+              <select name="guests" aria-label="Students"><option value="1">1 student</option><option value="2">2 students</option><option value="3">3 students</option><option value="4">4 students</option><option value="5">5 students</option><option value="6">6 students</option></select>
+            </label>
+            <button class="button primary" type="submit" data-icon="search" aria-label="Find your stay"></button>
+          </div>
+        </form>
+        <ul class="landing-benefits">
+          <li data-icon="check">No account needed</li>
+          <li data-icon="check">Transparent pricing</li>
+          <li data-icon="check">Requests reviewed before approval</li>
+        </ul>
+      </div>
+      <figure class="landing-photo">
+        <picture>
+          <source type="image/avif" srcset="/assets/photos/figma-hero-480.avif 480w, /assets/photos/figma-hero-800.avif 800w, /assets/photos/figma-hero-1200.avif 1200w" sizes="(max-width: 760px) min(90vw, 460px), (max-width: 1150px) 38vw, 481px">
+          <img src="/assets/photos/figma-hero.webp" srcset="/assets/photos/figma-hero-480.webp 480w, /assets/photos/figma-hero.webp 800w, /assets/photos/figma-hero-1200.webp 1200w" sizes="(max-width: 760px) min(90vw, 460px), (max-width: 1150px) 38vw, 481px" alt="An illustrative shared student bedroom with two beds and a sunlit window" width="800" height="450" fetchpriority="high">
+        </picture>
+        <figcaption class="landing-rate" id="landing-rate" hidden>
+          <span data-icon="bed" aria-hidden="true"></span>
+          <div><small>From</small><strong id="landing-price"></strong></div>
+        </figcaption>
+      </figure>
+    </section>
+    <div class="stay-types" id="how-it-works">
+      <section>
+        <span class="stay-type-icon" data-icon="clock" aria-hidden="true"></span>
+        <div><p class="landing-label">For a few nights</p><h2>Flex stays</h2><p>For busy days, late nights, project weeks, and those early lectures you cannot miss.</p>
+          <a href="/explore.html?category=Flex" data-icon-after="arrow-right">Explore flex stays</a></div>
+      </section>
+      <section>
+        <span class="stay-type-icon" data-icon="house" aria-hidden="true"></span>
+        <div><p class="landing-label">For the longer term</p><h2>Residence</h2><p>A stable, affordable place to call home for a semester or the full academic year.</p>
+          <a href="/explore.html?category=Residence" data-icon-after="arrow-right">Explore residences</a></div>
+      </section>
+    </div>
+    <section class="wrap landing-featured" id="stays" aria-labelledby="featured-title">
+      <div class="section-heading">
+        <div>
+          <p class="landing-label">Spaces near campus</p>
+          <h2 id="featured-title">Find your space.</h2>
+          <p>Honest student stays around Alexandria University.</p>
+        </div>
+        <div class="featured-tabs" role="group" aria-label="Featured stay type">
+          <button type="button" data-category="Flex" aria-pressed="true">Flex stay</button>
+          <button type="button" data-category="Residence" aria-pressed="false">Residence</button>
+        </div>
+      </div>
+      <div id="featured" class="card-grid" data-loading="Loading stays…"></div>
+      <a class="button outline landing-more" href="/explore.html" data-icon-after="arrow-right">Explore all housing</a>
+    </section>
+    <section class="wrap landing-about" id="about" aria-labelledby="about-title">
+      <div>
+        <p class="landing-label">Built around student life</p>
+        <h2 id="about-title">A clearer way to find your next room.</h2>
+        <p>Practical spaces, clear policies, and the information you need to make a confident choice.</p>
+        <a class="button primary" href="/explore.html" data-icon-after="arrow-right">Find your stay</a>
+      </div>
+      <div class="landing-pattern" aria-hidden="true"><i></i><i></i><i></i><span></span></div>
+    </section>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

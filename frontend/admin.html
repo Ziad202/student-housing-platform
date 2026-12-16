@@ -1,0 +1,99 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Administration | Student Housing Platform</title>
+  <script src="/js/theme.js"></script>
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/js/admin.js"></script>
+</head>
+<body>
+  <header id="site-header"></header>
+  <main class="wrap page" id="main">
+    <div class="page-heading"><h1>Administration</h1><p>Manage demo properties and review fictional reservation requests.</p></div>
+    <p id="admin-status" class="notice" role="status" hidden></p>
+    <section class="admin-section" aria-labelledby="properties-heading">
+      <div class="section-heading"><h2 id="properties-heading">Properties</h2><button class="button primary" type="button" id="add-property" data-icon="plus">Add property</button></div>
+      <div class="table-shell" id="admin-properties" data-loading="Loading properties…"></div>
+    </section>
+    <section class="admin-section" aria-labelledby="reservations-heading">
+      <div class="section-heading">
+        <h2 id="reservations-heading">Reservation requests</h2>
+        <label>View reservations
+          <select id="reservation-view">
+            <option value="current">Current</option>
+            <option value="refunds">Refunds pending</option>
+            <option value="archived">Archived</option>
+          </select>
+        </label>
+      </div>
+      <p id="reservation-status" class="notice" role="status" hidden></p>
+      <div class="table-shell" id="admin-reservations" data-loading="Loading requests…"></div>
+    </section>
+    <dialog id="reservation-dialog" aria-labelledby="reservation-dialog-title">
+      <form class="form-stack" id="reservation-form">
+        <h2 id="reservation-dialog-title"></h2>
+        <p id="reservation-dialog-description"></p>
+        <label>Refund follow-up
+          <select name="refundStatus">
+            <option value="">Choose a refund status</option>
+            <option value="Refund pending">Refund pending</option>
+            <option value="No refund due">No refund due</option>
+          </select>
+        </label>
+        <label>Amount refunded (EGP)
+          <input name="amount" type="number" min="0.01" step="0.01">
+        </label>
+        <p id="reservation-error" class="notice error" role="alert" hidden></p>
+        <div class="form-actions">
+          <button class="button outline" type="button" id="close-reservation-dialog">Go back</button>
+          <button class="button primary" type="submit" id="save-reservation-action">Save</button>
+        </div>
+      </form>
+    </dialog>
+    <dialog id="property-dialog" aria-labelledby="dialog-title">
+      <div class="section-heading"><h2 id="dialog-title">Add property</h2><button class="icon-button" id="close-dialog" type="button" aria-label="Close dialog" data-icon="x"></button></div>
+      <form class="form-stack" id="property-form">
+        <div class="field-grid">
+          <label>Property name<input name="name" required></label>
+          <label>Area<input name="area" required></label>
+          <label>Stay type<select name="category"><option>Flex</option><option>Residence</option></select></label>
+          <label>Booking unit<select name="bookingUnit"><option>room</option><option>bed</option><option>apartment</option></select></label>
+          <label>Rate (EGP per <span id="rate-unit">night</span>)<input name="rate" type="number" min="0.01" step="0.01" required></label>
+          <label>Guest capacity<input name="capacity" type="number" min="1" step="1" required></label>
+          <label>Eligibility<select name="policy"><option>Female</option><option>Male</option></select></label>
+          <label>One-time fee (EGP)<input name="fee" type="number" min="0" step="0.01" value="0" required></label>
+          <label>Fee label<input name="feeLabel"></label>
+          <label>Latitude<input name="lat" type="number" min="-90" max="90" step="any" value="31.2079" required></label>
+          <label>Longitude<input name="lng" type="number" min="-180" max="180" step="any" value="29.9257" required></label>
+          <label>Beds<input name="beds"></label>
+          <label>Kitchen<input name="kitchen"></label>
+          <label>Bathroom<input name="bathroom"></label>
+          <label>Privacy<input name="privacy"></label>
+        </div>
+        <fieldset class="property-photos">
+          <legend>Property photos</legend>
+          <div class="field-grid">
+            <label>Upload photos
+              <input type="file" id="property-photo-files" accept="image/jpeg,image/png,image/webp,.jpg,.jpeg,.png,.webp" multiple aria-describedby="photo-help">
+            </label>
+            <label>Illustrative photo<select name="image">
+              <option value="">Choose an illustrative photo</option><option value="/assets/photos/room.jpg">Twin room</option><option value="/assets/photos/desk.jpg">Desk and bed</option><option value="/assets/photos/sunroom.jpg">Sunlit bedroom</option><option value="/assets/photos/living.jpg">Shared living room</option>
+            </select></label>
+          </div>
+          <p id="photo-help">Upload up to 8 JPEG, PNG or WebP photos, 8 MB each. The first photo is the cover.</p>
+          <ul id="property-photo-preview" class="property-photo-preview" aria-label="Property photo gallery" hidden></ul>
+        </fieldset>
+        <label>Description<textarea name="description" rows="3" required></textarea></label>
+        <label>Amenities (comma-separated)<input name="amenities"></label>
+        <label>House rules (one per line)<textarea name="rules" rows="3"></textarea></label>
+        <label class="check"><input name="available" type="checkbox" checked> Available for requests</label>
+        <p id="property-error" class="notice error" role="alert" hidden></p>
+        <div class="form-actions"><button class="button outline" type="button" id="cancel-dialog">Cancel</button><button class="button primary" type="submit">Save property</button></div>
+      </form>
+    </dialog>
+  </main>
+  <footer id="site-footer"></footer>
+</body>
+</html>

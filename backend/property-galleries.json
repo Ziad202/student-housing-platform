@@ -1,0 +1,179 @@
+{
+  "flex-01": [
+    {
+      "src": "/assets/photos/flex-01-bedroom-800.webp",
+      "srcSet": "/assets/photos/flex-01-bedroom-480.webp 480w, /assets/photos/flex-01-bedroom-800.webp 800w, /assets/photos/flex-01-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-01-bedroom-480.avif 480w, /assets/photos/flex-01-bedroom-800.avif 800w, /assets/photos/flex-01-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Twin bedroom with two single wooden beds, two desks and a fan"
+    },
+    {
+      "src": "/assets/photos/flex-01-support-800.webp",
+      "srcSet": "/assets/photos/flex-01-support-480.webp 480w, /assets/photos/flex-01-support-800.webp 800w, /assets/photos/flex-01-support-1200.webp 1200w",
+      "avifSrcSet": "/assets/photos/flex-01-support-480.avif 480w, /assets/photos/flex-01-support-800.avif 800w, /assets/photos/flex-01-support-1200.avif 1200w",
+      "width": 1200,
+      "height": 800,
+      "alt": "Shared kitchen with a stove and wood cabinets"
+    }
+  ],
+  "flex-02": [
+    {
+      "src": "/assets/photos/flex-02-bedroom-800.webp",
+      "srcSet": "/assets/photos/flex-02-bedroom-480.webp 480w, /assets/photos/flex-02-bedroom-800.webp 800w, /assets/photos/flex-02-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-02-bedroom-480.avif 480w, /assets/photos/flex-02-bedroom-800.avif 800w, /assets/photos/flex-02-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Private single bedroom with a wooden desk and wardrobe"
+    },
+    {
+      "src": "/assets/photos/flex-02-support-800.webp",
+      "srcSet": "/assets/photos/flex-02-support-480.webp 480w, /assets/photos/flex-02-support-800.webp 800w, /assets/photos/flex-02-support-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-02-support-480.avif 480w, /assets/photos/flex-02-support-800.avif 800w, /assets/photos/flex-02-support-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared kitchen with muted cabinets and a compact fridge"
+    }
+  ],
+  "flex-03": [
+    {
+      "src": "/assets/photos/flex-03-bedroom-800.webp",
+      "srcSet": "/assets/photos/flex-03-bedroom-480.webp 480w, /assets/photos/flex-03-bedroom-800.webp 800w, /assets/photos/flex-03-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-03-bedroom-480.avif 480w, /assets/photos/flex-03-bedroom-800.avif 800w, /assets/photos/flex-03-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Twin bedroom with two separate beds and wall-mounted air conditioning"
+    },
+    {
+      "src": "/assets/photos/flex-03-support-800.webp",
+      "srcSet": "/assets/photos/flex-03-support-480.webp 480w, /assets/photos/flex-03-support-800.webp 800w, /assets/photos/flex-03-support-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-03-support-480.avif 480w, /assets/photos/flex-03-support-800.avif 800w, /assets/photos/flex-03-support-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared sitting area and washing machine"
+    }
+  ],
+  "flex-04": [
+    {
+      "src": "/assets/photos/flex-04-bedroom-800.webp",
+      "srcSet": "/assets/photos/flex-04-bedroom-480.webp 480w, /assets/photos/flex-04-bedroom-800.webp 800w, /assets/photos/flex-04-bedroom-1024.webp 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Twin bedroom in the four-person apartment"
+    },
+    {
+      "src": "/assets/photos/flex-04-support-800.webp",
+      "srcSet": "/assets/photos/flex-04-support-480.webp 480w, /assets/photos/flex-04-support-800.webp 800w, /assets/photos/flex-04-support-1024.webp 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Four-seat study and dining table next to the private kitchen"
+    }
+  ],
+  "flex-05": [
+    {
+      "src": "/assets/photos/flex-05-bedroom-800.webp",
+      "srcSet": "/assets/photos/flex-05-bedroom-480.webp 480w, /assets/photos/flex-05-bedroom-800.webp 800w, /assets/photos/flex-05-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-05-bedroom-480.avif 480w, /assets/photos/flex-05-bedroom-800.avif 800w, /assets/photos/flex-05-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared bedroom with a wooden bunk and a bedside shelf"
+    },
+    {
+      "src": "/assets/photos/flex-05-support-800.webp",
+      "srcSet": "/assets/photos/flex-05-support-480.webp 480w, /assets/photos/flex-05-support-800.webp 800w, /assets/photos/flex-05-support-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/flex-05-support-480.avif 480w, /assets/photos/flex-05-support-800.avif 800w, /assets/photos/flex-05-support-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared tiled bathroom with a shower and sink"
+    }
+  ],
+  "residence-01": [
+    {
+      "src": "/assets/photos/residence-01-bedroom-800.webp",
+      "srcSet": "/assets/photos/residence-01-bedroom-480.webp 480w, /assets/photos/residence-01-bedroom-800.webp 800w, /assets/photos/residence-01-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-01-bedroom-480.avif 480w, /assets/photos/residence-01-bedroom-800.avif 800w, /assets/photos/residence-01-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared bedroom with three separate single beds"
+    },
+    {
+      "src": "/assets/photos/residence-01-support-800.webp",
+      "srcSet": "/assets/photos/residence-01-support-480.webp 480w, /assets/photos/residence-01-support-800.webp 800w, /assets/photos/residence-01-support-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-01-support-480.avif 480w, /assets/photos/residence-01-support-800.avif 800w, /assets/photos/residence-01-support-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Private kitchen, washing machine and shared study table"
+    }
+  ],
+  "residence-02": [
+    {
+      "src": "/assets/photos/residence-02-bedroom-800.webp",
+      "srcSet": "/assets/photos/residence-02-bedroom-480.webp 480w, /assets/photos/residence-02-bedroom-800.webp 800w, /assets/photos/residence-02-bedroom-1200.webp 1200w",
+      "avifSrcSet": "/assets/photos/residence-02-bedroom-480.avif 480w, /assets/photos/residence-02-bedroom-800.avif 800w, /assets/photos/residence-02-bedroom-1200.avif 1200w",
+      "width": 1200,
+      "height": 800,
+      "alt": "Twin bedroom with two single beds and study desks"
+    },
+    {
+      "src": "/assets/photos/residence-02-support-800.webp",
+      "srcSet": "/assets/photos/residence-02-support-480.webp 480w, /assets/photos/residence-02-support-800.webp 800w, /assets/photos/residence-02-support-1200.webp 1200w",
+      "avifSrcSet": "/assets/photos/residence-02-support-480.avif 480w, /assets/photos/residence-02-support-800.avif 800w, /assets/photos/residence-02-support-1200.avif 1200w",
+      "width": 1200,
+      "height": 800,
+      "alt": "Two study desks by the window in the twin room"
+    }
+  ],
+  "residence-03": [
+    {
+      "src": "/assets/photos/residence-03-bedroom-800.webp",
+      "srcSet": "/assets/photos/residence-03-bedroom-480.webp 480w, /assets/photos/residence-03-bedroom-800.webp 800w, /assets/photos/residence-03-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-03-bedroom-480.avif 480w, /assets/photos/residence-03-bedroom-800.avif 800w, /assets/photos/residence-03-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Private single bedroom with a window desk and fan"
+    },
+    {
+      "src": "/assets/photos/residence-03-support-800.webp",
+      "srcSet": "/assets/photos/residence-03-support-480.webp 480w, /assets/photos/residence-03-support-800.webp 800w, /assets/photos/residence-03-support-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-03-support-480.avif 480w, /assets/photos/residence-03-support-800.avif 800w, /assets/photos/residence-03-support-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "A closer look at the window-side study space"
+    }
+  ],
+  "residence-04": [
+    {
+      "src": "/assets/photos/residence-04-bedroom-800.webp",
+      "srcSet": "/assets/photos/residence-04-bedroom-480.webp 480w, /assets/photos/residence-04-bedroom-800.webp 800w, /assets/photos/residence-04-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-04-bedroom-480.avif 480w, /assets/photos/residence-04-bedroom-800.avif 800w, /assets/photos/residence-04-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared bedroom with two separate single beds and a wardrobe"
+    },
+    {
+      "src": "/assets/photos/residence-04-support-800.webp",
+      "srcSet": "/assets/photos/residence-04-support-480.webp 480w, /assets/photos/residence-04-support-800.webp 800w, /assets/photos/residence-04-support-1024.webp 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Shared kitchen and laundry with a small sink and cooker"
+    }
+  ],
+  "residence-05": [
+    {
+      "src": "/assets/photos/residence-05-bedroom-800.webp",
+      "srcSet": "/assets/photos/residence-05-bedroom-480.webp 480w, /assets/photos/residence-05-bedroom-800.webp 800w, /assets/photos/residence-05-bedroom-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-05-bedroom-480.avif 480w, /assets/photos/residence-05-bedroom-800.avif 800w, /assets/photos/residence-05-bedroom-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Two-bed bedroom in the four-person apartment"
+    },
+    {
+      "src": "/assets/photos/residence-05-support-800.webp",
+      "srcSet": "/assets/photos/residence-05-support-480.webp 480w, /assets/photos/residence-05-support-800.webp 800w, /assets/photos/residence-05-support-1024.webp 1024w",
+      "avifSrcSet": "/assets/photos/residence-05-support-480.avif 480w, /assets/photos/residence-05-support-800.avif 800w, /assets/photos/residence-05-support-1024.avif 1024w",
+      "width": 1024,
+      "height": 764,
+      "alt": "Private lounge and kitchen with a group-work table"
+    }
+  ]
+}
